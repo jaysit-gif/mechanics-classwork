@@ -48,14 +48,14 @@ $$
 
 $$
 fR = I\alpha = \tfrac25 mR^2\cdot\frac{a}{R}
-\;\Rightarrow\; f = \tfrac25 ma \tag{2}
+\mkern5mu \Rightarrow\mkern5mu  f = \tfrac25 ma \tag{2}
 $$
 
 Put (2) in (1):
 
 $$
 mg\sin\theta = ma + \tfrac25 ma = \tfrac75 ma
-\;\Rightarrow\; a = \tfrac57 g\sin\theta
+\mkern5mu \Rightarrow\mkern5mu  a = \tfrac57 g\sin\theta
 $$
 
 Friction:
@@ -67,8 +67,8 @@ $$
 **Minimum coefficient of friction.** The normal force is $N = mg\cos\theta$. Pure rolling needs $f \le \mu N$:
 
 $$
-\tfrac27 mg\sin\theta \le \mu\, mg\cos\theta
-\;\Rightarrow\; \mu \ge \tfrac27\tan\theta
+\tfrac27 mg\sin\theta \le \mu\thinspace  mg\cos\theta
+\mkern5mu \Rightarrow\mkern5mu  \mu \ge \tfrac27\tan\theta
 $$
 
 $$
@@ -91,7 +91,7 @@ $$
 
 $$
 2T\cdot R = I\alpha = \tfrac12 mR^2\cdot\frac{a}{R}
-\;\Rightarrow\; 2T = \tfrac12 ma \tag{2}
+\mkern5mu \Rightarrow\mkern5mu  2T = \tfrac12 ma \tag{2}
 $$
 
 The no-slip condition between string and cylinder gives $\alpha = a/R$, because the top points of the cylinder at the string contact are momentarily at rest.
@@ -99,7 +99,7 @@ The no-slip condition between string and cylinder gives $\alpha = a/R$, because 
 Put (2) in (1):
 
 $$
-mg = ma + \tfrac12 ma = \tfrac32 ma \;\Rightarrow\; a = \tfrac23 g
+mg = ma + \tfrac12 ma = \tfrac32 ma \mkern5mu \Rightarrow\mkern5mu  a = \tfrac23 g
 $$
 
 **(a) Tension in each string:**
@@ -111,7 +111,7 @@ $$
 **(b) Speed after falling $h$** (starts from rest, constant $a$):
 
 $$
-v^2 = 2ah = \tfrac43 gh \;\Rightarrow\; v = \sqrt{\tfrac{4gh}{3}}
+v^2 = 2ah = \tfrac43 gh \mkern5mu \Rightarrow\mkern5mu  v = \sqrt{\tfrac{4gh}{3}}
 $$
 
 *Energy check:* $mgh = \tfrac12 mv^2 + \tfrac12 I\omega^2 = \tfrac12 mv^2 + \tfrac14 mv^2 = \tfrac34 mv^2$, so $v^2 = \tfrac43 gh$. ✔
@@ -138,20 +138,20 @@ $$
 
 $$
 FR - fR = I\alpha = \tfrac25 mR^2\cdot\frac aR
-\;\Rightarrow\; F - f = \tfrac25 ma \tag{2}
+\mkern5mu \Rightarrow\mkern5mu  F - f = \tfrac25 ma \tag{2}
 $$
 
 Add (1) and (2):
 
 $$
-2F = \tfrac75 ma \;\Rightarrow\; a = \frac{10F}{7m}
+2F = \tfrac75 ma \mkern5mu \Rightarrow\mkern5mu  a = \frac{10F}{7m}
 $$
 
 Subtract (2) from (1):
 
 $$
 2f = \tfrac35 ma = \tfrac35\cdot\frac{10F}{7} = \frac{6F}{7}
-\;\Rightarrow\; f = \frac{3F}{7}
+\mkern5mu \Rightarrow\mkern5mu  f = \frac{3F}{7}
 $$
 
 The result is positive, so friction acts **forward, in the same direction as $F$**.
@@ -183,7 +183,7 @@ $$
 **Method 2: kinematics (check).** Same steps as problem 1 with $I=\tfrac12 mR^2$ give $a = \tfrac23 g\sin\theta$. Then $v^2 = 2al = \tfrac43 gl\sin\theta$. ✔
 
 $$
-\boxed{v = \sqrt{\tfrac43\, g\, l\sin\theta}}
+\boxed{v = \sqrt{\tfrac43\thinspace  g\thinspace  l\sin\theta}}
 $$
 
 ---
@@ -225,7 +225,7 @@ $$
 $$
 \begin{aligned}
 v^2 &= \frac{2(M-m)gh}{(M+m) + I/r^2} \\
-&= \frac{2(M-m)g h\, r^2}{I + (M+m)r^2}
+&= \frac{2(M-m)g h\thinspace  r^2}{I + (M+m)r^2}
 \end{aligned}
 $$
 
@@ -239,13 +239,13 @@ Substitute $v$:
 
 $$
 \begin{aligned}
-L &= \frac{1}{r}\sqrt{\frac{2(M-m)gh\,r^2}{I+(M+m)r^2}}\;\left[I+(M+m)r^2\right] \\
-&= \sqrt{2(M-m)\,g\,h\,\left[I+(M+m)r^2\right]}
+L &= \frac{1}{r}\sqrt{\frac{2(M-m)gh\thinspace r^2}{I+(M+m)r^2}}\mkern5mu \left[I+(M+m)r^2\right] \\
+&= \sqrt{2(M-m)\thinspace g\thinspace h\thinspace \left[I+(M+m)r^2\right]}
 \end{aligned}
 $$
 
 $$
-\boxed{L = \sqrt{2(M-m)\,g\,h\,\bigl[I + (M+m)r^2\bigr]}}
+\boxed{L = \sqrt{2(M-m)\thinspace g\thinspace h\thinspace \bigl[I + (M+m)r^2\bigr]}}
 $$
 
 ---
@@ -285,15 +285,15 @@ $$
 Initially the block's speed is $v_0 = \omega r$. The block stops when all initial kinetic energy has gone into gravitational potential energy (the incline is smooth, so no energy is lost to friction). Let the block travel a distance $d$ up the incline, a height $d\sin\theta$.
 
 $$
-\underbrace{\tfrac12 I\omega^2}_{\text{wheel}} + \underbrace{\tfrac12 M(\omega r)^2}_{\text{block}} = Mg\,d\sin\theta
+\underset{\text{wheel}}{\underbrace{\tfrac12 I\omega^2}} + \underset{\text{block}}{\underbrace{\tfrac12 M(\omega r)^2}} = Mg\thinspace d\sin\theta
 $$
 
 $$
-d = \frac{(I + Mr^2)\,\omega^2}{2Mg\sin\theta}
+d = \frac{(I + Mr^2)\thinspace \omega^2}{2Mg\sin\theta}
 $$
 
 $$
-\boxed{d = \frac{(I + Mr^2)\,\omega^2}{2\,M g\sin\theta}}
+\boxed{d = \frac{(I + Mr^2)\thinspace \omega^2}{2\thinspace M g\sin\theta}}
 $$
 
 ---
@@ -308,10 +308,10 @@ $$
 I = \tfrac12 MR^2 = \tfrac12(4)(0.2)^2 = 0.08\ \text{kg m}^2
 $$
 
-**Acceleration.** Block: $mg - T = ma$. Cylinder: $TR = I\alpha = I\,a/R$, so $T = \tfrac12 Ma$. Then
+**Acceleration.** Block: $mg - T = ma$. Cylinder: $TR = I\alpha = I\thinspace a/R$, so $T = \tfrac12 Ma$. Then
 
 $$
-mg = ma + \tfrac12 Ma \;\Rightarrow\; a = \frac{mg}{m + M/2} = \frac{2(9.8)}{2+2} = 4.9\ \text{m/s}^2
+mg = ma + \tfrac12 Ma \mkern5mu \Rightarrow\mkern5mu  a = \frac{mg}{m + M/2} = \frac{2(9.8)}{2+2} = 4.9\ \text{m/s}^2
 $$
 
 **1. Speed of the block just before reaching the ground:**
@@ -364,7 +364,7 @@ $$
 **Given:** $\tau = 5\ \text{N m}$, $\Delta\theta = 4\ \text{rad}$.
 
 $$
-W = \tau\,\Delta\theta = 5\times 4 = 20\ \text{J}
+W = \tau\thinspace \Delta\theta = 5\times 4 = 20\ \text{J}
 $$
 
 $$
@@ -378,7 +378,7 @@ $$
 **Given:** $\tau = 3\theta^2$ (N m), $\theta$ from $0$ to $2$ rad.
 
 $$
-W = \int_0^{2}\tau\,d\theta = \int_0^{2} 3\theta^2\,d\theta = \left[\theta^3\right]_0^{2} = 8 - 0 = 8\ \text{J}
+W = \int_0^{2}\tau\thinspace d\theta = \int_0^{2} 3\theta^2\thinspace d\theta = \left[\theta^3\right]_0^{2} = 8 - 0 = 8\ \text{J}
 $$
 
 $$
@@ -396,7 +396,7 @@ $$
 | 3 | $a = 10F/(7m)$, $f = 3F/7$ forward |
 | 4 | $v = \sqrt{\tfrac43 gl\sin\theta}$ |
 | 5 | $25/22 \approx 1.14$ rev/s |
-| 6 | $L = \sqrt{2(M-m)gh\,[I+(M+m)r^2]}$ |
+| 6 | $L = \sqrt{2(M-m)gh\thinspace [I+(M+m)r^2]}$ |
 | 7 | $K = 4\times10^{-3}\ \text{J}$, $L = 8\times10^{-4}\ \text{kg m}^2\text{/s}$ |
 | 8 | $d = (I+Mr^2)\omega^2/(2Mg\sin\theta)$ |
 | 9 | $v \approx 4.43$ m/s, $\omega \approx 22.1$ rad/s, $T = 9.8$ N, $\Delta U = 39.2$ J, $K_{\text{cyl}} = K_{\text{block}} = 19.6$ J |

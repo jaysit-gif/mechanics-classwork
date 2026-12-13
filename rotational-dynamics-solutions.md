@@ -22,15 +22,15 @@ MEC101 (Mechanics) class work.
 Initial angular speed:
 
 $$
-\omega_0 = 100\,\text{rev/min} = \frac{100 \times 2\pi}{60} = \frac{10\pi}{3}\,\text{rad/s}
+\omega_0 = 100\thinspace \text{rev/min} = \frac{100 \times 2\pi}{60} = \frac{10\pi}{3}\thinspace \text{rad/s}
 $$
 
-Time $t = 15\,\text{s}$, final $\omega = 0$.
+Time $t = 15\thinspace \text{s}$, final $\omega = 0$.
 
 Angular acceleration:
 
 $$
-\alpha = \frac{0 - \omega_0}{t} = -\frac{10\pi}{45} = -\frac{2\pi}{9}\,\text{rad/s}^2
+\alpha = \frac{0 - \omega_0}{t} = -\frac{10\pi}{45} = -\frac{2\pi}{9}\thinspace \text{rad/s}^2
 $$
 
 Angular displacement:
@@ -39,7 +39,7 @@ $$
 \begin{aligned}
 \theta &= \omega_0 t + \frac12\alpha t^2 \\
 &= \left(\frac{10\pi}{3}\right)(15) + \frac12\left(-\frac{2\pi}{9}\right)(225) \\
-&= 50\pi - 25\pi = 25\pi\,\text{rad}
+&= 50\pi - 25\pi = 25\pi\thinspace \text{rad}
 \end{aligned}
 $$
 
@@ -53,89 +53,89 @@ $$
 Maximum angular speed:
 
 $$
-\omega_{\max} = 400\,\text{rpm} = \frac{400 \times 2\pi}{60} = \frac{40\pi}{3}\,\text{rad/s}
+\omega_{\max} = 400\thinspace \text{rpm} = \frac{400 \times 2\pi}{60} = \frac{40\pi}{3}\thinspace \text{rad/s}
 $$
 
-Time to reach it from rest: $t = 5\,\text{s}$.
+Time to reach it from rest: $t = 5\thinspace \text{s}$.
 
 $$
-\alpha = \frac{\omega_{\max}}{5} = \frac{8\pi}{3}\,\text{rad/s}^2
+\alpha = \frac{\omega_{\max}}{5} = \frac{8\pi}{3}\thinspace \text{rad/s}^2
 $$
 
-Half maximum speed: $\omega = \frac{20\pi}{3}\,\text{rad/s}$.
+Half maximum speed: $\omega = \frac{20\pi}{3}\thinspace \text{rad/s}$.
 
 Time taken:
 
 $$
-t' = \frac{\omega}{\alpha} = 2.5\,\text{s}
+t' = \frac{\omega}{\alpha} = 2.5\thinspace \text{s}
 $$
 
 ## 3. Pulley with bucket
-Radius $r = 10\,\text{cm} = 0.1\,\text{m}$, linear speed $v = 0.2\,\text{m/s}$, linear acceleration $a = 4.0\,\text{m/s}^2$.
+Radius $r = 10\thinspace \text{cm} = 0.1\thinspace \text{m}$, linear speed $v = 0.2\thinspace \text{m/s}$, linear acceleration $a = 4.0\thinspace \text{m/s}^2$.
 
 Since the rope does not slip:
 
 $$
-\omega = \frac{v}{r} = \frac{0.2}{0.1} = 2\,\text{rad/s}
+\omega = \frac{v}{r} = \frac{0.2}{0.1} = 2\thinspace \text{rad/s}
 $$
 
 $$
-\alpha = \frac{a}{r} = \frac{4}{0.1} = 40\,\text{rad/s}^2
+\alpha = \frac{a}{r} = \frac{4}{0.1} = 40\thinspace \text{rad/s}^2
 $$
 
 ## 4. Moment of inertia of wheel
-Torque $\tau = Fr = 5.0 \times 0.10 = 0.50\,\mathrm{N\cdot m}$.
+Torque $\tau = Fr = 5.0 \times 0.10 = 0.50\thinspace \mathrm{N\cdot m}$.
 
-Given $\alpha = 2.0\,\text{rad/s}^2$:
+Given $\alpha = 2.0\thinspace \text{rad/s}^2$:
 
 $$
-I = \frac{\tau}{\alpha} = \frac{0.50}{2.0} = 0.25\,\mathrm{kg\cdot m^2}
+I = \frac{\tau}{\alpha} = \frac{0.50}{2.0} = 0.25\thinspace \mathrm{kg\cdot m^2}
 $$
 
 ## 5. Angle rotated in successive seconds
-From rest, $\theta_1 = 2.5\,\text{rad}$ in first second:
+From rest, $\theta_1 = 2.5\thinspace \text{rad}$ in first second:
 
 $$
 \begin{aligned}
 \theta &= \frac12\alpha t^2 \\
 \Rightarrow\quad 2.5 &= \frac12\alpha \\
-\Rightarrow\quad \alpha &= 5\,\text{rad/s}^2
+\Rightarrow\quad \alpha &= 5\thinspace \text{rad/s}^2
 \end{aligned}
 $$
 
 Angle rotated in the next (second) second:
 
 $$
-\theta_2 = \frac12\alpha(2)^2 - \frac12\alpha(1)^2 = 10 - 2.5 = 7.5\,\text{rad}
+\theta_2 = \frac12\alpha(2)^2 - \frac12\alpha(1)^2 = 10 - 2.5 = 7.5\thinspace \text{rad}
 $$
 
 ## 6. Torque to stop the wheel
 
 $$
-\omega_0 = 50\,\text{rpm} = \frac{5\pi}{3}\,\text{rad/s}, \quad t = 60\,\text{s}, \quad \omega = 0
+\omega_0 = 50\thinspace \text{rpm} = \frac{5\pi}{3}\thinspace \text{rad/s}, \quad t = 60\thinspace \text{s}, \quad \omega = 0
 $$
 
 $$
-\alpha = \frac{0 - \omega_0}{t} = -\frac{\pi}{36}\,\text{rad/s}^2
+\alpha = \frac{0 - \omega_0}{t} = -\frac{\pi}{36}\thinspace \text{rad/s}^2
 $$
 
 $$
-\tau = I\alpha = 2 \times \left(-\frac{\pi}{36}\right) = -\frac{\pi}{18}\,\mathrm{N\cdot m}
+\tau = I\alpha = 2 \times \left(-\frac{\pi}{36}\right) = -\frac{\pi}{18}\thinspace \mathrm{N\cdot m}
 $$
 
-Magnitude: $\dfrac{\pi}{18}\,\mathrm{N\cdot m}$.
+Magnitude: $\dfrac{\pi}{18}\thinspace \mathrm{N\cdot m}$.
 
 ## 7. Angular velocity after 5 s
-Torque $\tau = Fr = 20 \times 0.20 = 4.0\,\mathrm{N\cdot m}$.
+Torque $\tau = Fr = 20 \times 0.20 = 4.0\thinspace \mathrm{N\cdot m}$.
 
 $$
-\alpha = \frac{\tau}{I} = \frac{4.0}{0.20} = 20\,\text{rad/s}^2
+\alpha = \frac{\tau}{I} = \frac{4.0}{0.20} = 20\thinspace \text{rad/s}^2
 $$
 
-From rest after $t = 5.0\,\text{s}$:
+From rest after $t = 5.0\thinspace \text{s}$:
 
 $$
-\omega = \alpha t = 100\,\text{rad/s}
+\omega = \alpha t = 100\thinspace \text{rad/s}
 $$
 
 ## 8. Acceleration of the two blocks (Atwood machine with massive pulley)
