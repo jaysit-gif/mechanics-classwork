@@ -39,28 +39,33 @@ Rolling without slipping: $v_{cm} = \omega R$ and $a_{cm} = \alpha R$.
 Let $a$ be the acceleration down the incline and $f$ the static friction acting up the incline (at the contact point).
 
 **Translation (along the incline):**
+
 $$
 mg\sin\theta - f = ma \tag{1}
 $$
 
 **Rotation about the centre** (only friction has a torque about the centre):
+
 $$
 fR = I\alpha = \tfrac25 mR^2\cdot\frac{a}{R}
 \;\Rightarrow\; f = \tfrac25 ma \tag{2}
 $$
 
 Put (2) in (1):
+
 $$
 mg\sin\theta = ma + \tfrac25 ma = \tfrac75 ma
 \;\Rightarrow\; a = \tfrac57 g\sin\theta
 $$
 
 Friction:
+
 $$
 f = \tfrac25 m\cdot\tfrac57 g\sin\theta = \tfrac27 mg\sin\theta
 $$
 
 **Minimum coefficient of friction.** The normal force is $N = mg\cos\theta$. Pure rolling needs $f \le \mu N$:
+
 $$
 \tfrac27 mg\sin\theta \le \mu\, mg\cos\theta
 \;\Rightarrow\; \mu \ge \tfrac27\tan\theta
@@ -77,28 +82,34 @@ $$
 **Assumed setup (standard HC Verma figure, not available here):** the cylinder (mass $m$, radius $R$) hangs from two vertical strings wrapped around it, with the upper ends fixed to the ceiling. As the cylinder falls, the strings unwind, so it rotates about its axis while its centre moves down. $I = \tfrac12 mR^2$. Each string has tension $T$.
 
 **Translation (downward positive):**
+
 $$
 mg - 2T = ma \tag{1}
 $$
 
 **Rotation about the centre** (the two tensions act at distance $R$ from the axis):
+
 $$
 2T\cdot R = I\alpha = \tfrac12 mR^2\cdot\frac{a}{R}
 \;\Rightarrow\; 2T = \tfrac12 ma \tag{2}
 $$
+
 The no-slip condition between string and cylinder gives $\alpha = a/R$, because the top points of the cylinder at the string contact are momentarily at rest.
 
 Put (2) in (1):
+
 $$
 mg = ma + \tfrac12 ma = \tfrac32 ma \;\Rightarrow\; a = \tfrac23 g
 $$
 
 **(a) Tension in each string:**
+
 $$
 T = \tfrac14 ma = \tfrac14 m\cdot\tfrac23 g = \tfrac{mg}{6}
 $$
 
 **(b) Speed after falling $h$** (starts from rest, constant $a$):
+
 $$
 v^2 = 2ah = \tfrac43 gh \;\Rightarrow\; v = \sqrt{\tfrac{4gh}{3}}
 $$
@@ -118,26 +129,31 @@ $$
 Let the sphere accelerate with $a$ in the direction of $F$. Take friction $f$ at the contact point to act forward (in the direction of $F$); if the result is negative, it acts backward.
 
 **Translation:**
+
 $$
 F + f = ma \tag{1}
 $$
 
 **Rotation about the centre.** $F$ at the top gives torque $FR$. Friction at the bottom, pointing forward, gives torque $fR$ in the opposite sense:
+
 $$
 FR - fR = I\alpha = \tfrac25 mR^2\cdot\frac aR
 \;\Rightarrow\; F - f = \tfrac25 ma \tag{2}
 $$
 
 Add (1) and (2):
+
 $$
 2F = \tfrac75 ma \;\Rightarrow\; a = \frac{10F}{7m}
 $$
 
 Subtract (2) from (1):
+
 $$
 2f = \tfrac35 ma = \tfrac35\cdot\frac{10F}{7} = \frac{6F}{7}
 \;\Rightarrow\; f = \frac{3F}{7}
 $$
+
 The result is positive, so friction acts **forward, in the same direction as $F$**.
 
 $$
@@ -151,11 +167,15 @@ $$
 **Given:** solid cylinder released from rest at the top of an incline of angle $\theta$ and length $l$; rolls without slipping. $I = \tfrac12 mR^2$.
 
 **Method 1: energy conservation.** Height lost: $h = l\sin\theta$. Friction does no work in pure rolling, so
+
 $$
-mgl\sin\theta = \tfrac12 mv^2 + \tfrac12 I\omega^2
-= \tfrac12 mv^2 + \tfrac12\left(\tfrac12 mR^2\right)\frac{v^2}{R^2}
-= \tfrac34 mv^2
+\begin{aligned}
+mgl\sin\theta &= \tfrac12 mv^2 + \tfrac12 I\omega^2 \\
+&= \tfrac12 mv^2 + \tfrac12\left(\tfrac12 mR^2\right)\frac{v^2}{R^2} \\
+&= \tfrac34 mv^2
+\end{aligned}
 $$
+
 $$
 v^2 = \tfrac43 gl\sin\theta
 $$
@@ -173,11 +193,13 @@ $$
 **Given:** perimeter $= 2\pi R = 220\ \text{cm} = 2.2\ \text{m}$, speed $v = 9\ \text{km/h}$.
 
 Speed in SI units:
+
 $$
 v = 9\times\frac{1000}{3600} = 2.5\ \text{m/s}
 $$
 
 In pure rolling, the wheel advances one perimeter per revolution, so
+
 $$
 \text{revolutions per second} = \frac{v}{2\pi R} = \frac{2.5}{2.2} = \frac{25}{22}\approx 1.14
 $$
@@ -190,28 +212,36 @@ $$
 
 ## 6. Angular momentum of the pulley-and-masses system
 
-**Given:** masses $M > m$ hang on either side of a pulley (radius $r$, moment of inertia $I$) over a light string that does not slip. Released from rest. Find the angular momentum about the pulley axis when $M$ has descended $h$.
+**Given:** masses $M \gt m$ hang on either side of a pulley (radius $r$, moment of inertia $I$) over a light string that does not slip. Released from rest. Find the angular momentum about the pulley axis when $M$ has descended $h$.
 
 Let the common speed of the masses be $v$, so the pulley's angular speed is $\omega = v/r$.
 
 **Energy conservation** (system starts from rest; $M$ falls $h$, $m$ rises $h$):
+
 $$
 (M-m)gh = \tfrac12 (M+m)v^2 + \tfrac12 I\frac{v^2}{r^2}
 $$
+
 $$
-v^2 = \frac{2(M-m)gh}{(M+m) + I/r^2}
-= \frac{2(M-m)g h\, r^2}{I + (M+m)r^2}
+\begin{aligned}
+v^2 &= \frac{2(M-m)gh}{(M+m) + I/r^2} \\
+&= \frac{2(M-m)g h\, r^2}{I + (M+m)r^2}
+\end{aligned}
 $$
 
 **Angular momentum about the pulley axis.** Each moving mass has angular momentum $mvr$ about the axis (the velocity is perpendicular to the lever arm $r$), and the two add in the same sense:
+
 $$
 L = Mvr + mvr + I\omega = (M+m)vr + \frac{Iv}{r} = \frac{v}{r}\left[I + (M+m)r^2\right]
 $$
 
 Substitute $v$:
+
 $$
-L = \frac{1}{r}\sqrt{\frac{2(M-m)gh\,r^2}{I+(M+m)r^2}}\;\left[I+(M+m)r^2\right]
-= \sqrt{2(M-m)\,g\,h\,\left[I+(M+m)r^2\right]}
+\begin{aligned}
+L &= \frac{1}{r}\sqrt{\frac{2(M-m)gh\,r^2}{I+(M+m)r^2}}\;\left[I+(M+m)r^2\right] \\
+&= \sqrt{2(M-m)\,g\,h\,\left[I+(M+m)r^2\right]}
+\end{aligned}
 $$
 
 $$
@@ -225,16 +255,19 @@ $$
 **Given:** $m = 200\ \text{g} = 0.2\ \text{kg}$, $R = 4.0\ \text{cm} = 0.04\ \text{m}$, $\omega = 10\ \text{rad/s}$, axis along a diameter.
 
 Moment of inertia about a diameter:
+
 $$
 I = \tfrac14 mR^2 = \tfrac14(0.2)(0.04)^2 = 8\times10^{-5}\ \text{kg m}^2
 $$
 
 Kinetic energy:
+
 $$
 K = \tfrac12 I\omega^2 = \tfrac12(8\times10^{-5})(10)^2 = 4\times10^{-3}\ \text{J}
 $$
 
 Angular momentum:
+
 $$
 L = I\omega = (8\times10^{-5})(10) = 8\times10^{-4}\ \text{kg m}^2/\text{s}
 $$
@@ -254,6 +287,7 @@ Initially the block's speed is $v_0 = \omega r$. The block stops when all initia
 $$
 \underbrace{\tfrac12 I\omega^2}_{\text{wheel}} + \underbrace{\tfrac12 M(\omega r)^2}_{\text{block}} = Mg\,d\sin\theta
 $$
+
 $$
 d = \frac{(I + Mr^2)\,\omega^2}{2Mg\sin\theta}
 $$
@@ -269,43 +303,52 @@ $$
 **Given:** solid cylinder $M = 4\ \text{kg}$, $R = 0.2\ \text{m}$, fixed horizontal frictionless axle through its centre. Block $m = 2\ \text{kg}$ on a light string wound around the cylinder, released from rest, falls $h = 2\ \text{m}$. Use $g = 9.8\ \text{m/s}^2$ (values for $g = 10\ \text{m/s}^2$ given after).
 
 Moment of inertia of the cylinder:
+
 $$
 I = \tfrac12 MR^2 = \tfrac12(4)(0.2)^2 = 0.08\ \text{kg m}^2
 $$
 
 **Acceleration.** Block: $mg - T = ma$. Cylinder: $TR = I\alpha = I\,a/R$, so $T = \tfrac12 Ma$. Then
+
 $$
 mg = ma + \tfrac12 Ma \;\Rightarrow\; a = \frac{mg}{m + M/2} = \frac{2(9.8)}{2+2} = 4.9\ \text{m/s}^2
 $$
 
 **1. Speed of the block just before reaching the ground:**
+
 $$
 v = \sqrt{2ah} = \sqrt{2(4.9)(2)} = \sqrt{19.6} \approx 4.43\ \text{m/s}
 $$
 
 **2. Angular velocity of the cylinder:**
+
 $$
 \omega = \frac vR = \frac{4.427}{0.2} \approx 22.1\ \text{rad/s}
 $$
 
 **3. Tension in the string:**
+
 $$
 T = m(g - a) = 2(9.8 - 4.9) = 9.8\ \text{N}
-\qquad(\text{check: } \tfrac12 Ma = \tfrac12(4)(4.9) = 9.8\ \text{N}\ ✔)
+\qquad\bigl(\text{check: } \tfrac12 Ma = \tfrac12(4)(4.9) = 9.8\ \text{N}\bigr)
 $$
 
 **4. Potential energy of the block** (lost during the fall, which is what turns into kinetic energy):
+
 $$
 \Delta U = mgh = 2(9.8)(2) = 39.2\ \text{J}
 $$
 
 **5. Kinetic energies:**
+
 $$
 K_{\text{block}} = \tfrac12 mv^2 = \tfrac12(2)(19.6) = 19.6\ \text{J}
 $$
+
 $$
 K_{\text{cylinder}} = \tfrac12 I\omega^2 = \tfrac12(0.08)(22.136)^2 = 19.6\ \text{J}
 $$
+
 Total $= 39.2\ \text{J} = mgh$ ✔ (energy conserved).
 
 $$
@@ -335,7 +378,7 @@ $$
 **Given:** $\tau = 3\theta^2$ (N m), $\theta$ from $0$ to $2$ rad.
 
 $$
-W = \int_0^{2}\tau\,d\theta = \int_0^{2} 3\theta^2\,d\theta = \Big[\theta^3\Big]_0^{2} = 8 - 0 = 8\ \text{J}
+W = \int_0^{2}\tau\,d\theta = \int_0^{2} 3\theta^2\,d\theta = \left[\theta^3\right]_0^{2} = 8 - 0 = 8\ \text{J}
 $$
 
 $$
@@ -354,7 +397,7 @@ $$
 | 4 | $v = \sqrt{\tfrac43 gl\sin\theta}$ |
 | 5 | $25/22 \approx 1.14$ rev/s |
 | 6 | $L = \sqrt{2(M-m)gh\,[I+(M+m)r^2]}$ |
-| 7 | $K = 4\times10^{-3}$ J, $L = 8\times10^{-4}$ kg m²/s |
+| 7 | $K = 4\times10^{-3}\ \text{J}$, $L = 8\times10^{-4}\ \text{kg m}^2\text{/s}$ |
 | 8 | $d = (I+Mr^2)\omega^2/(2Mg\sin\theta)$ |
 | 9 | $v \approx 4.43$ m/s, $\omega \approx 22.1$ rad/s, $T = 9.8$ N, $\Delta U = 39.2$ J, $K_{\text{cyl}} = K_{\text{block}} = 19.6$ J |
 | 10 | $20$ J |
